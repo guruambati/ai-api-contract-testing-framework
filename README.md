@@ -53,9 +53,6 @@ flowchart TD
 ```
 ai-api-contract-testing-framework/
 ├── .github/workflows/ci.yml
-├── docs/
-│   ├── interview-notes.md
-│   └── resume-bullets.md
 ├── src/
 │   ├── contracts/
 │   │   ├── request_validator.py    # Field presence, types, enum values
